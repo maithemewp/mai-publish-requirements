@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": ">=8.2",
-        "yahnis-elsts/plugin-update-checker": "^5"
+        "yahnis-elsts/plugin-update-checker": "^6"
     },
     "require-dev": {
         "phpunit/phpunit": "^9",

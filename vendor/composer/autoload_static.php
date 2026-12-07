@@ -7,7 +7,7 @@ namespace Composer\Autoload;
 class ComposerStaticInitfeece85797c21a345016c80931a6e5b4
 {
     public static $files = array (
-        'bc0af1337b39f0d750e835f5263eb646' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v5p7.php',
+        'd7b84b18862ca404853ecae4a88762f0' => __DIR__ . '/..' . '/yahnis-elsts/plugin-update-checker/load-v6p0.php',
     );
 
     public static $prefixLengthsPsr4 = array (
@@ -26,21 +26,6 @@ class ComposerStaticInitfeece85797c21a345016c80931a6e5b4
 
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
-        'Mai\\PublishRequirements\\Context' => __DIR__ . '/../..' . '/includes/Context.php',
-        'Mai\\PublishRequirements\\Gate' => __DIR__ . '/../..' . '/includes/Gate.php',
-        'Mai\\PublishRequirements\\Plugin' => __DIR__ . '/../..' . '/includes/Plugin.php',
-        'Mai\\PublishRequirements\\Result' => __DIR__ . '/../..' . '/includes/Result.php',
-        'Mai\\PublishRequirements\\Rules' => __DIR__ . '/../..' . '/includes/Rules.php',
-        'Mai\\PublishRequirements\\Rules\\ContentLength' => __DIR__ . '/../..' . '/includes/Rules/ContentLength.php',
-        'Mai\\PublishRequirements\\Rules\\Excerpt' => __DIR__ . '/../..' . '/includes/Rules/Excerpt.php',
-        'Mai\\PublishRequirements\\Rules\\FeaturedImage' => __DIR__ . '/../..' . '/includes/Rules/FeaturedImage.php',
-        'Mai\\PublishRequirements\\Rules\\ImageAltText' => __DIR__ . '/../..' . '/includes/Rules/ImageAltText.php',
-        'Mai\\PublishRequirements\\Rules\\Rule' => __DIR__ . '/../..' . '/includes/Rules/Rule.php',
-        'Mai\\PublishRequirements\\Rules\\RuleInterface' => __DIR__ . '/../..' . '/includes/Rules/RuleInterface.php',
-        'Mai\\PublishRequirements\\Rules\\TermCount' => __DIR__ . '/../..' . '/includes/Rules/TermCount.php',
-        'Mai\\PublishRequirements\\Rules\\TitleLength' => __DIR__ . '/../..' . '/includes/Rules/TitleLength.php',
-        'Mai\\PublishRequirements\\Severity' => __DIR__ . '/../..' . '/includes/Severity.php',
-        'Mai\\PublishRequirements\\Updater' => __DIR__ . '/../..' . '/includes/Updater.php',
     );
 
     public static function getInitializer(ClassLoader $loader)

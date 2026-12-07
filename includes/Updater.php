@@ -6,7 +6,7 @@ namespace Mai\PublishRequirements;
 
 defined( 'ABSPATH' ) || exit;
 
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Tag-based updater (no setBranch): sites only see an update when a GitHub
