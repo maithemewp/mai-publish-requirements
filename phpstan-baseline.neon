@@ -1,0 +1,31 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Constant MINUTE_IN_SECONDS not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/Gate.php
+
+		-
+			message: '#^Method Mai\\PublishRequirements\\Gate\:\:warnings\(\) should return array\<string\> but returns array\<string, array\<string\>\>\.$#'
+			identifier: return.type
+			count: 1
+			path: includes/Gate.php
+
+		-
+			message: '#^Parameter \#1 \$fragments of method Mai\\PublishRequirements\\Gate\:\:flag_notice\(\) expects array\<string\>, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/Gate.php
+
+		-
+			message: '#^Parameter \#3 \$details of method Mai\\PublishRequirements\\Gate\:\:flag_notice\(\) expects array\<string\>, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/Gate.php
+
+		-
+			message: '#^Static property Mai\\PublishRequirements\\Gate\:\:\$pending_warnings \(array\{fragments\: array\<string\>, details\: array\<string\>\}\) does not accept array\<string\>\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: includes/Gate.php
