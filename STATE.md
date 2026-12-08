@@ -1,5 +1,5 @@
 # State
-Updated: 2026-12-08 by Claude (fleet current-and-consistent pass)
+Updated: 2026-12-08 by Claude (fleet pass, then the WordPress 7.2 check)
 
 ## Now
 - 0.2.0 is the last tag. `develop` carries unreleased work on top: the Confirm severity, the EmbedCount rule, rule `detail` sentences, warnings as full sentences, plugin-update-checker 6.0. CHANGES.md lists it under Unreleased.
@@ -18,7 +18,7 @@ Updated: 2026-12-08 by Claude (fleet current-and-consistent pass)
 - Nothing.
 
 ## Verify
-- PHPUnit: dev install in a throwaway copy, then `WP_TESTS_DIR=<lib> vendor/bin/phpunit`. 105 tests green on PHP 8.2, 8.3 and 8.4 (2026-12-08). The bootstrap reads `tests/wp-tests-config.php` when present (git-ignored, machine-specific).
+- PHPUnit: dev install in a throwaway copy, then `WP_TESTS_DIR=<lib> vendor/bin/phpunit`. 105 tests green on PHP 8.2, 8.3 and 8.4 (2026-12-08), and again on WordPress 7.2 on PHP 8.2 and 8.4 with no change. CI installs `latest`, so it is on 7.2 already. php-stubs/wordpress-stubs has no 7.2 release yet (newest v7.1.2). The bootstrap reads `tests/wp-tests-config.php` when present (git-ignored, machine-specific).
 - `composer stan` after a dev install. Only errors not in the baseline fail.
 - `php /tmp/dg-v1/bin/deployable-guard check --root=.` prints `OK: committed autoloader is deployable as-is.`
 - CI: `ci.yml` runs tests on 8.2 and 8.3 and the deployable smoke on 8.2 to 8.4; `deployable.yml` and `phpstan.yml` come from the deployable-guard templates.
