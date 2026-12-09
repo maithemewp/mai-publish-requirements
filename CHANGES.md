@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (12/8/26)
 
 **A rule can say why it matters.** A `Result` may carry a `detail` sentence, shown between the recommendation and "Publish anyway?", and after the recommendation in the warning notice. Authors who meet the same warning often read a bare recommendation as an opinion. `EmbedCount` takes its reason as a `detail` argument, because what an embed costs depends on the site: one that defers its embeds until a reader asks has a different story from one that loads every player on sight. Two rules that give the same reason say it once.
 
@@ -11,6 +11,8 @@
 **Warnings read "We recommend you …"** instead of "You may also want to …". That matches the Confirm dialog word for word, less its closing "Publish anyway?", so the warning after a save reads the way the question before it did.
 
 **New rule: `EmbedCount`.** A ceiling on embeds, 12 by default, warning by default. It counts Embed blocks of any provider, iframes (YouTube, Vimeo and Spotify embed code), pasted social embed code (Bluesky, Twitter/X, Instagram, TikTok, Threads), `[embed]` shortcodes, and, in classic content, a link alone on its line that a registered oEmbed provider claims. Plain blockquotes and ordinary links are not embeds. An Embed block's own URL is not counted twice.
+
+**Updated the plugin updater to version 6.0.**
 
 ## 0.2.0
 
