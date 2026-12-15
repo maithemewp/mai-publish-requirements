@@ -21,7 +21,6 @@ Updated: 2026-12-08 by Claude (fleet pass, WordPress 7.2 check, 0.3.0 release)
 - `composer stan` after a dev install. Only errors not in the baseline fail.
 - `php /tmp/dg-v1/bin/deployable-guard check --root=.` prints `OK: committed autoloader is deployable as-is.`
 - CI: `ci.yml` runs tests on 8.2 and 8.3 and the deployable smoke on 8.2 to 8.4; `deployable.yml` and `phpstan.yml` come from the deployable-guard templates.
-- `zsh ~/Plugins/.agents/audit.sh mai-publish-requirements` prints only the plugin name and the PHPUnit 11 major, which the WordPress test library blocks.
 
 ## Gotchas
 - Nothing is enforced until a site registers rules through `mai_publish_requirements_rules`. A bare install gates nothing, and CI checks that.
