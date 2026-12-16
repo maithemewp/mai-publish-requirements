@@ -7,9 +7,7 @@ use Mai\PublishRequirements\Context;
 use Mai\PublishRequirements\Rules\FeaturedImage;
 use Mai\PublishRequirements\Severity;
 
-/**
- * @covers \Mai\PublishRequirements\Gate
- */
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Gate::class)]
 class Test_Gate extends WP_UnitTestCase {
 
 	/** @var callable|null */

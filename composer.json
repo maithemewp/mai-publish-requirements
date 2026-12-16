@@ -13,7 +13,7 @@
         "yahnis-elsts/plugin-update-checker": "^6"
     },
     "require-dev": {
-        "phpunit/phpunit": "^9.6",
+        "phpunit/phpunit": "^11.5",
         "yoast/phpunit-polyfills": "^4.0",
         "bizbudding/deployable-guard": "^1",
         "phpstan/phpstan": "^2.4",
@@ -50,5 +50,15 @@
             "type": "vcs",
             "url": "https://github.com/bizbudding/deployable-guard"
         }
-    ]
+    ],
+    "extra": {
+        "mai-plugins": {
+            "held": {
+                "composer:phpunit/phpunit": {
+                    "version": "12",
+                    "why": "PHPUnit 12 needs PHP 8.3, the plugin supports 8.2"
+                }
+            }
+        }
+    }
 }

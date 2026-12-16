@@ -7,9 +7,7 @@ use Mai\PublishRequirements\Result;
 use Mai\PublishRequirements\Rules\FeaturedImage;
 use Mai\PublishRequirements\Severity;
 
-/**
- * @covers \Mai\PublishRequirements\Rules\FeaturedImage
- */
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\FeaturedImage::class)]
 class Test_Featured_Image_Rule extends WP_UnitTestCase {
 
 	private function context_without_image(): Context {

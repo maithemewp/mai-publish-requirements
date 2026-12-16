@@ -11,9 +11,8 @@ use Mai\PublishRequirements\Severity;
 /**
  * Confirm: the block editor asks "Publish anyway?" before the post goes live,
  * and every other path treats the result as a warning.
- *
- * @covers \Mai\PublishRequirements\Gate
  */
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Gate::class)]
 class Test_Confirm extends WP_UnitTestCase {
 
 	/** @var callable|null */

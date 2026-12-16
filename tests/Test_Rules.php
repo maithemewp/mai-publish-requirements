@@ -9,10 +9,8 @@ use Mai\PublishRequirements\Rules\FeaturedImage;
 use Mai\PublishRequirements\Rules\Rule;
 use Mai\PublishRequirements\Severity;
 
-/**
- * @covers \Mai\PublishRequirements\Rules
- * @covers \Mai\PublishRequirements\Rules\Rule
- */
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\Rule::class)]
 class Test_Rules extends WP_UnitTestCase {
 
 	/** @var callable[] */
