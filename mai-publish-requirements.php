@@ -20,6 +20,16 @@ declare( strict_types=1 );
 
 defined( 'ABSPATH' ) || exit;
 
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.2',
+		'Mai Publish Requirements'
+	)
+) {
+	return;
+}
+
 define( 'MAI_PUBLISH_REQUIREMENTS_VERSION', '0.3.0' );
 define( 'MAI_PUBLISH_REQUIREMENTS_FILE', __FILE__ );
 
