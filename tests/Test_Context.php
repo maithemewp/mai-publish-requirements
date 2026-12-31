@@ -4,9 +4,7 @@ declare( strict_types=1 );
 
 use Mai\PublishRequirements\Context;
 
-/**
- * @covers \Mai\PublishRequirements\Context
- */
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Context::class)]
 class Test_Context extends WP_UnitTestCase {
 
 	public function test_new_post_going_to_publish_is_a_transition(): void {

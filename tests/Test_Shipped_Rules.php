@@ -12,14 +12,12 @@ use Mai\PublishRequirements\Rules\TermCount;
 use Mai\PublishRequirements\Rules\TitleLength;
 use Mai\PublishRequirements\Severity;
 
-/**
- * @covers \Mai\PublishRequirements\Rules\TermCount
- * @covers \Mai\PublishRequirements\Rules\ContentLength
- * @covers \Mai\PublishRequirements\Rules\Excerpt
- * @covers \Mai\PublishRequirements\Rules\TitleLength
- * @covers \Mai\PublishRequirements\Rules\ImageAltText
- * @covers \Mai\PublishRequirements\Rules\EmbedCount
- */
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\TermCount::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\ContentLength::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\Excerpt::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\TitleLength::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\ImageAltText::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\Mai\PublishRequirements\Rules\EmbedCount::class)]
 class Test_Shipped_Rules extends WP_UnitTestCase {
 
 	private function rest_context( array $params = [], string $content = '', array $fields = [] ): Context {

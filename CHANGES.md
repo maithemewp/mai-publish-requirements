@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 (12/31/26)
+* Fixed: On PHP older than 8.2 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 0.3.0 (12/8/26)
 
 **A rule can say why it matters.** A `Result` may carry a `detail` sentence, shown between the recommendation and "Publish anyway?", and after the recommendation in the warning notice. Authors who meet the same warning often read a bare recommendation as an opinion. `EmbedCount` takes its reason as a `detail` argument, because what an embed costs depends on the site: one that defers its embeds until a reader asks has a different story from one that loads every player on sight. Two rules that give the same reason say it once.
